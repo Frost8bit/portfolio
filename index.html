@@ -84,6 +84,8 @@
     .section-head p{color:var(--muted);max-width:445px;font-size:14px;margin:0}
     .experience{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}
     .eyebrow{font:600 12px var(--mono);color:var(--accent);letter-spacing:.03em;margin:0 0 13px}
+    .experience + .experience{margin-top:16px}
+    .experience .experience-specialty{color:var(--text);font-size:14px;font-weight:650;margin:0 0 12px}
     .experience h3{font-size:26px;line-height:1.22;letter-spacing:-.035em;margin:0 0 10px}
     .experience p{font-size:15px;color:var(--muted);margin-bottom:0}
     .tasks{margin:0;padding:0;list-style:none;display:grid;gap:12px}
@@ -146,7 +148,7 @@
           <p class="intro">IT · Operations · Reliability</p>
           <h1 id="hero-title"><span>Oleksii</span><span>Bondar.</span></h1>
           <p class="role">Application Support Engineer</p>
-          <p class="hero-copy">I work at the intersection of application operations, observability and infrastructure — investigating production issues, connecting technical signals, and helping teams keep services reliable.</p>
+          <p class="hero-copy">With 6+ years in technical support, I work across application operations, observability and infrastructure — investigating production issues, connecting technical signals, and helping teams keep services reliable.</p>
           <div class="actions">
             <a class="btn primary" href="#experience">View my experience <span class="arrow" aria-hidden="true">↓</span></a>
             <a class="btn secondary" href="https://github.com/Frost8bit">GitHub <span class="arrow" aria-hidden="true">↗</span></a>
@@ -166,14 +168,23 @@
     </section>
     <section id="experience" aria-labelledby="exp-title">
       <div class="wrap">
-        <div class="section-head"><h2 id="exp-title">Professional experience</h2><p>Hands-on Level 2 support for business-critical applications and production environments.</p></div>
+        <div class="section-head"><h2 id="exp-title">Professional experience</h2><p>6+ years in technical and application support, spanning production environments, VoIP, networking and Linux systems.</p></div>
         <article class="experience">
-          <div><p class="eyebrow">Current focus</p><h3>Level 2 / Environments Support</h3><p>I help maintain service continuity in a 24/7 support environment, working with engineering and operations teams to investigate incidents and resolve technical issues.</p></div>
+          <div><p class="eyebrow">Jun 2025 &ndash; Present</p><h3>Application Support Analyst</h3><p class="experience-specialty">Level 2 / Environments Support</p><p>I help maintain service continuity in a 24/7 support environment, working with engineering and operations teams to investigate incidents and resolve technical issues.</p></div>
           <ul class="tasks">
             <li><strong>Production monitoring:</strong> investigate alerts, service behaviour and application health using observability tools.</li>
             <li><strong>Incident troubleshooting:</strong> correlate logs, queries and available source-code context to narrow down potential causes.</li>
             <li><strong>Operational coordination:</strong> manage escalations and shift handovers; participate in deployment and major incident calls.</li>
             <li><strong>Continuous improvement:</strong> support root cause analysis, document findings and share practical knowledge.</li>
+          </ul>
+        </article>
+        <article class="experience">
+          <div><p class="eyebrow">Jul 2020 &ndash; Jun 2025</p><h3>Support Engineer</h3><p class="experience-specialty">VoIP &amp; technical support</p><p>Five years of hands-on support experience with telecommunications technologies, Linux-based environments and networked applications.</p></div>
+          <ul class="tasks">
+            <li><strong>VoIP &amp; networking:</strong> troubleshoot SIP signalling, TCP/IP connectivity and network-related issues.</li>
+            <li><strong>Linux systems:</strong> work with Linux / Red Hat Enterprise Linux, Apache and Bash to investigate technical problems.</li>
+            <li><strong>Database support:</strong> use MySQL knowledge when troubleshooting application and service issues.</li>
+            <li><strong>Technical problem solving:</strong> diagnose issues across application, system and network layers.</li>
           </ul>
         </article>
       </div>
@@ -183,8 +194,8 @@
         <div class="section-head"><h2 id="stack-title">Technical stack</h2><p>Tools and technologies I use in support, troubleshooting and personal learning.</p></div>
         <div class="grid">
           <article class="card"><h3>Observability</h3><p>Monitoring, alert investigation, log analysis and application performance.</p><div class="chips"><span class="chip">New Relic</span><span class="chip">NRQL</span><span class="chip">Dynatrace</span><span class="chip">Quantum Metric</span><span class="chip">Nagios</span></div></article>
-          <article class="card"><h3>Cloud &amp; infrastructure</h3><p>Cloud fundamentals, Linux systems, service configuration and automation.</p><div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">Linux / RHEL</span><span class="chip">Bash</span><span class="chip">Ansible</span><span class="chip">Microservices</span></div></article>
-          <article class="card"><h3>Databases &amp; networking</h3><p>Working with data stores, protocols, APIs and interconnected systems.</p><div class="chips"><span class="chip">MySQL</span><span class="chip">Cassandra</span><span class="chip">Elasticsearch</span><span class="chip">REST APIs</span><span class="chip">TCP/IP</span><span class="chip">SIP / VoIP</span></div></article>
+          <article class="card"><h3>Cloud &amp; infrastructure</h3><p>Cloud fundamentals, Linux systems, service configuration and automation.</p><div class="chips"><span class="chip">Microsoft Azure</span><span class="chip">Linux / RHEL</span><span class="chip">Bash</span><span class="chip">Apache</span><span class="chip">Ansible</span><span class="chip">Microservices</span></div></article>
+          <article class="card"><h3>Databases &amp; networking</h3><p>Working with data stores, protocols, APIs and interconnected systems.</p><div class="chips"><span class="chip">MySQL</span><span class="chip">Cassandra</span><span class="chip">Elasticsearch</span><span class="chip">REST APIs</span><span class="chip">TCP/IP</span><span class="chip">SIP / VoIP</span><span class="chip">Network administration</span></div></article>
           <article class="card"><h3>Service operations</h3><p>Incident workflows, knowledge management and AI-assisted investigation.</p><div class="chips"><span class="chip">ServiceNow</span><span class="chip">Jira</span><span class="chip">Confluence</span><span class="chip">GitHub</span><span class="chip">GitHub Copilot</span></div></article>
         </div>
       </div>
